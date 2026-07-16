@@ -1,0 +1,21 @@
+{
+  "title": "SSMNet: Slice-sequence and multi-scale attention for ACL injury classification",
+  "description": "Reproducibility code for SSMNet, including the SSDC and MSFAA modules, sagittal knee MRI preprocessing, MRNet training, kneeMRI five-fold cross-validation, evaluation, and model profiling.",
+  "creators": [
+    {
+      "name": "Huang, Jinling",
+      "affiliation": "Nanjing Tech University Pujiang Institute"
+    }
+  ],
+  "keywords": [
+    "anterior cruciate ligament",
+    "knee MRI",
+    "deep learning",
+    "medical imaging",
+    "PyTorch"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0"
+}
